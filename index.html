@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚡ OshoMoh — Digital Products & Tools</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,system-ui,sans-serif;background:#0a0a0f;color:#fff;min-height:100vh}
+.hero{text-align:center;padding:60px 20px 40px;background:radial-gradient(ellipse at center,#1a1a3e 0%,#0a0a0f 70%)}
+.hero h1{font-size:clamp(32px,7vw,48px);font-weight:800;background:linear-gradient(135deg,#667eea,#764ba2,#f093fb);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#888;font-size:16px;margin-top:10px;max-width:500px;margin-left:auto;margin-right:auto}
+.stats{display:flex;gap:30px;justify-content:center;margin-top:25px;flex-wrap:wrap}
+.stat{text-align:center}
+.stat-num{font-size:24px;font-weight:800;color:#667eea}
+.stat-label{font-size:11px;color:#666;text-transform:uppercase;letter-spacing:1px}
+.section{max-width:1100px;margin:0 auto;padding:30px 16px}
+.section h2{font-size:22px;margin-bottom:20px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:20px;transition:all 0.3s}
+.card:hover{border-color:#667eea;transform:translateY(-2px)}
+.card-icon{font-size:32px;margin-bottom:10px}
+.card h3{font-size:15px;margin-bottom:6px}
+.card p{font-size:12px;color:#888;margin-bottom:12px;line-height:1.5}
+.card-link{display:inline-block;color:#667eea;font-size:13px;font-weight:600;text-decoration:none}
+.card-link:hover{text-decoration:underline}
+.links{text-align:center;padding:40px 20px}
+.links h2{margin-bottom:20px}
+.link-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;max-width:800px;margin:0 auto}
+.link-btn{display:block;padding:14px;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;text-align:center;transition:all 0.2s}
+.link-btn:hover{opacity:0.9;transform:translateY(-1px)}
+footer{text-align:center;padding:30px;color:#333;font-size:12px;border-top:1px solid rgba(255,255,255,0.05)}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<h1>⚡ OshoMoh</h1>
+<p>Digital products, tools & automation. Built with AI. Works while you sleep.</p>
+<div class="stats">
+<div class="stat"><div class="stat-num">6</div><div class="stat-label">Products</div></div>
+<div class="stat"><div class="stat-num">10</div><div class="stat-label">Free Tools</div></div>
+<div class="stat"><div class="stat-num">8</div><div class="stat-label">Extensions</div></div>
+<div class="stat"><div class="stat-num">5</div><div class="stat-label">Ebooks</div></div>
+</div>
+</div>
+
+<div class="links">
+<h2>🛒 Buy Products</h2>
+<div class="link-grid">
+<a href="https://oshomoh.github.io/zeta-store/" class="link-btn">⚡ ZETA Store</a>
+</div>
+</div>
+
+<div class="section">
+<h2>🛠️ Free Tools (No Signup)</h2>
+<div class="grid">
+<div class="card"><div class="card-icon">📝</div><h3>Invoice Generator</h3><p>Professional invoices. GST support. Offline.</p><a href="https://oshomoh.github.io/zeta-tools/contract-generator-pro/" class="card-link">Use Free →</a></div>
+<div class="card"><div class="card-icon">📄</div><h3>Resume Builder</h3><p>3 templates. Live preview. PDF export.</p><a href="https://oshomoh.github.io/zeta-tools/" class="card-link">Use Free →</a></div>
+<div class="card"><div class="card-icon">📱</div><h3>QR Generator</h3><p>URLs, WiFi, vCards. Custom colors.</p><a href="https://oshomoh.github.io/zeta-tools/" class="card-link">Use Free →</a></div>
+<div class="card"><div class="card-icon">🔐</div><h3>Password Generator</h3><p>Ultra-secure passwords & passphrases.</p><a href="https://oshomoh.github.io/zeta-tools/password-generator-pro/" class="card-link">Use Free →</a></div>
+<div class="card"><div class="card-icon">🎨</div><h3>Color Palette</h3><p>Perfect color schemes for designers.</p><a href="https://oshomoh.github.io/zeta-tools/color-palette-generator/" class="card-link">Use Free →</a></div>
+<div class="card"><div class="card-icon">🔍</div><h3>Regex Tester</h3><p>Test & debug regular expressions.</p><a href="https://oshomoh.github.io/zeta-tools/regex-tester-pro/" class="card-link">Use Free →</a></div>
+</div>
+</div>
+
+<div class="section">
+<h2>🧩 Chrome Extensions</h2>
+<div class="grid">
+<div class="card"><div class="card-icon">🔍</div><h3>SEO Analyzer</h3><p>Instant SEO analysis of any webpage.</p><a href="https://github.com/OshoMoh/zeta-extensions" class="card-link">Download →</a></div>
+<div class="card"><div class="card-icon">💰</div><h3>Price Drop Alert</h3><p>Get notified when prices drop.</p><a href="https://github.com/OshoMoh/zeta-extensions" class="card-link">Download →</a></div>
+<div class="card"><div class="card-icon">📸</div><h3>Screenshot Pro</h3><p>Full-page screenshots with annotations.</p><a href="https://github.com/OshoMoh/zeta-extensions" class="card-link">Download →</a></div>
+<div class="card"><div class="card-icon">💾</div><h3>Social Downloader</h3><p>Save images & videos from social media.</p><a href="https://github.com/OshoMoh/zeta-extensions" class="card-link">Download →</a></div>
+</div>
+</div>
+
+<div class="section">
+<h2>📚 Ebooks</h2>
+<div class="grid">
+<div class="card"><div class="card-icon">🤖</div><h3>The AI Freelancer's Playbook</h3><p>How to earn ₹1 Lakh/month using AI. Complete guide for Indian freelancers.</p><a href="https://github.com/OshoMoh/zeta-ebooks" class="card-link">Get It →</a></div>
+<div class="card"><div class="card-icon">💰</div><h3>Indian Tax Guide 2026</h3><p>Save ₹1 Lakh+ every year. 80C, 80D, HRA, NPS decoded.</p><a href="https://github.com/OshoMoh/zeta-ebooks" class="card-link">Get It →</a></div>
+<div class="card"><div class="card-icon">🚀</div><h3>Passive Income with Digital Products</h3><p>Complete guide to selling digital products on Gumroad, Etsy & more.</p><a href="https://github.com/OshoMoh/zeta-ebooks" class="card-link">Get It →</a></div>
+</div>
+</div>
+
+<div class="links">
+<h2>🔗 All Repos</h2>
+<div class="link-grid">
+<a href="https://github.com/OshoMoh/zeta-store" class="link-btn">🏪 Store</a>
+<a href="https://github.com/OshoMoh/zeta-tools" class="link-btn">🛠️ Tools</a>
+<a href="https://github.com/OshoMoh/zeta-extensions" class="link-btn">🧩 Extensions</a>
+<a href="https://github.com/OshoMoh/zeta-ebooks" class="link-btn">📚 Ebooks</a>
+<a href="https://github.com/OshoMoh/zeta-apis" class="link-btn">🔌 APIs</a>
+<a href="https://github.com/OshoMoh/zeta-products" class="link-btn">📦 Products</a>
+<a href="https://github.com/OshoMoh/zeta-empire" class="link-btn">⚡ Empire</a>
+</div>
+</div>
+
+<footer>Built with ⚡ by ZETA · Powered by GitHub Pages</footer>
+
+</body>
+</html>
